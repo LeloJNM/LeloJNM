@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="196" viewBox="0 0 430 196" role="img" aria-label="Flight computer: Flight computer for model rockets: board design and altimetry firmware that validates payload ejection.">
+<rect x="1" y="1" width="428" height="194" rx="12" fill="#0D3A2C" stroke="#1F5C47" stroke-width="2"/>
+<rect x="1" y="22" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="39" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="56" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="73" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="90" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="107" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="124" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="141" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="158" width="12" height="10" rx="2" fill="#D6A84E"/>
+<text x="34" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#EEF1EA" text-anchor="start" >Flight computer</text>
+<text x="34" y="64" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" fill="#9FB8AC" text-anchor="start" >PCB + firmware</text>
+<text x="34" y="94" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#EEF1EA" text-anchor="start" >Flight computer for model rockets: board design and</text>
+<text x="34" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#EEF1EA" text-anchor="start" >altimetry firmware that validates payload ejection.</text>
+<rect x="34" y="156" width="40" height="22" rx="4" fill="none" stroke="#D6A84E" stroke-width="1.2"/>
+<text x="54.0" y="171" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#D6A84E" text-anchor="middle" >C++</text>
+<rect x="82" y="156" width="80" height="22" rx="4" fill="none" stroke="#D6A84E" stroke-width="1.2"/>
+<text x="122.0" y="171" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#D6A84E" text-anchor="middle" >embedded</text>
+<rect x="170" y="156" width="40" height="22" rx="4" fill="none" stroke="#D6A84E" stroke-width="1.2"/>
+<text x="190.0" y="171" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#D6A84E" text-anchor="middle" >PCB</text>
+</svg>

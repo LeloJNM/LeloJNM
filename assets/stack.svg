@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="324" viewBox="0 0 880 324" role="img" aria-label="Bill of materials: the technologies I use and where I used them">
+<rect x="1" y="1" width="878" height="322" rx="16" fill="#0D3A2C" stroke="#1F5C47" stroke-width="2"/>
+<text x="34" y="40" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#EEF1EA" text-anchor="start" >Bill of materials</text>
+<text x="34" y="70" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#D6A84E" text-anchor="start" >Area</text>
+<text x="220" y="70" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#D6A84E" text-anchor="start" >Parts</text>
+<text x="640" y="70" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#D6A84E" text-anchor="start" >Used in</text>
+<line x1="34" y1="78" x2="846" y2="78" stroke="#D6A84E" stroke-width="1"/>
+<text x="34" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#EEF1EA" text-anchor="start" >Firmware &amp; hardware</text>
+<text x="220" y="96" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13.5" font-weight="400" fill="#EEF1EA" text-anchor="start" >C, C++, ESP32-S3, ESP32-CAM, Arduino, I2S audio,</text>
+<text x="220" y="115" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13.5" font-weight="400" fill="#EEF1EA" text-anchor="start" >PCB design</text>
+<text x="640" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#9FB8AC" text-anchor="start" >TRIL voice robot, flight</text>
+<text x="640" y="115" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#9FB8AC" text-anchor="start" >computer</text>
+<line x1="34" y1="128" x2="846" y2="128" stroke="#1F5C47" stroke-width="1"/>
+<text x="34" y="148" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#EEF1EA" text-anchor="start" >Backend &amp; AI</text>
+<text x="220" y="148" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13.5" font-weight="400" fill="#EEF1EA" text-anchor="start" >Python, FastAPI, WebSocket, OpenAI API, pytest,</text>
+<text x="220" y="167" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13.5" font-weight="400" fill="#EEF1EA" text-anchor="start" >SQLite, PostgreSQL, Docker</text>
+<text x="640" y="148" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#9FB8AC" text-anchor="start" >TRIL voice robot,</text>
+<text x="640" y="167" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#9FB8AC" text-anchor="start" >ExternaGran</text>
+<line x1="34" y1="180" x2="846" y2="180" stroke="#1F5C47" stroke-width="1"/>
+<text x="34" y="200" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#EEF1EA" text-anchor="start" >Web &amp; mobile</text>
+<text x="220" y="200" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13.5" font-weight="400" fill="#EEF1EA" text-anchor="start" >TypeScript, React, React Native / Expo, Node.js /</text>
+<text x="220" y="219" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13.5" font-weight="400" fill="#EEF1EA" text-anchor="start" >Express, OpenAPI</text>
+<text x="640" y="200" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#9FB8AC" text-anchor="start" >ExternaGran</text>
+<line x1="34" y1="232" x2="846" y2="232" stroke="#1F5C47" stroke-width="1"/>
+<text x="34" y="252" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#EEF1EA" text-anchor="start" >Machine learning</text>
+<text x="220" y="252" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13.5" font-weight="400" fill="#EEF1EA" text-anchor="start" >scikit-learn, OpenCV</text>
+<text x="640" y="252" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#9FB8AC" text-anchor="start" >PropertyClassification</text>
+<line x1="34" y1="265" x2="846" y2="265" stroke="#1F5C47" stroke-width="1"/>
+<text x="34" y="285" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#EEF1EA" text-anchor="start" >Tools</text>
+<text x="220" y="285" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="13.5" font-weight="400" fill="#EEF1EA" text-anchor="start" >Git, GitHub, Claude Code, VS Code</text>
+<text x="640" y="285" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#9FB8AC" text-anchor="start" >every project</text>
+<line x1="34" y1="298" x2="846" y2="298" stroke="#1F5C47" stroke-width="1"/>
+</svg>

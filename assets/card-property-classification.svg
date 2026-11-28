@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="196" viewBox="0 0 430 196" role="img" aria-label="PropertyClassification: Sorts 24,450 residential properties into four price tiers with a Random Forest and stratified 10-fold validation.">
+<rect x="1" y="1" width="428" height="194" rx="12" fill="#0D3A2C" stroke="#1F5C47" stroke-width="2"/>
+<rect x="1" y="22" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="39" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="56" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="73" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="90" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="107" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="124" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="141" width="12" height="10" rx="2" fill="#D6A84E"/>
+<rect x="1" y="158" width="12" height="10" rx="2" fill="#D6A84E"/>
+<text x="34" y="42" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#EEF1EA" text-anchor="start" >PropertyClassification</text>
+<text x="34" y="64" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" fill="#9FB8AC" text-anchor="start" >machine learning</text>
+<text x="408" y="42" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#7FE3F0" text-anchor="end" >F1 0.88</text>
+<text x="34" y="94" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#EEF1EA" text-anchor="start" >Sorts 24,450 residential properties into four price</text>
+<text x="34" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#EEF1EA" text-anchor="start" >tiers with a Random Forest and stratified 10-fold</text>
+<text x="34" y="134" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#EEF1EA" text-anchor="start" >validation.</text>
+<rect x="34" y="156" width="64" height="22" rx="4" fill="none" stroke="#D6A84E" stroke-width="1.2"/>
+<text x="66.0" y="171" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#D6A84E" text-anchor="middle" >Python</text>
+<rect x="106" y="156" width="112" height="22" rx="4" fill="none" stroke="#D6A84E" stroke-width="1.2"/>
+<text x="162.0" y="171" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#D6A84E" text-anchor="middle" >scikit-learn</text>
+</svg>

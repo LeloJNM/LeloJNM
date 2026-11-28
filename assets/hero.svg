@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="340" viewBox="0 0 880 340" role="img" aria-label="Aurélio Magalhães: firmware, backends and voice AI built end to end">
+<style>
+  .pulse { animation: run 6s linear infinite; }
+  @keyframes run { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -1400; } }
+  @media (prefers-reduced-motion: reduce) { .pulse { animation: none; opacity: 0; } }
+</style>
+<rect x="1" y="1" width="878" height="338" rx="16" fill="#0D3A2C" stroke="#1F5C47" stroke-width="2"/>
+<pattern id="pour" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#1F5C47" stroke-width="1" opacity="0.35"/></pattern>
+<rect x="560" y="22" width="296" height="120" rx="8" fill="url(#pour)"/>
+<circle cx="24" cy="24" r="7" fill="none" stroke="#D6A84E" stroke-width="3"/><circle cx="24" cy="24" r="3.5" fill="#092A20"/>
+<circle cx="856" cy="24" r="7" fill="none" stroke="#D6A84E" stroke-width="3"/><circle cx="856" cy="24" r="3.5" fill="#092A20"/>
+<circle cx="24" cy="316" r="7" fill="none" stroke="#D6A84E" stroke-width="3"/><circle cx="24" cy="316" r="3.5" fill="#092A20"/>
+<circle cx="856" cy="316" r="7" fill="none" stroke="#D6A84E" stroke-width="3"/><circle cx="856" cy="316" r="3.5" fill="#092A20"/>
+<text x="52" y="74" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#EEF1EA" text-anchor="start" >Aurélio Magalhães</text>
+<text x="52" y="106" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#9FB8AC" text-anchor="start" >Computer engineering student at UFPB, João Pessoa, Brazil</text>
+<text x="52" y="132" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#EEF1EA" text-anchor="start" >I build systems end to end: from the board and its firmware</text>
+<text x="52" y="154" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#EEF1EA" text-anchor="start" >to the backend and the voice AI on top of it.</text>
+<circle cx="62" cy="224.0" r="12" fill="none" stroke="#9FB8AC" stroke-width="1.5"/>
+<circle cx="62" cy="224.0" r="4" fill="#D6A84E"/>
+<text x="62" y="204.0" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10" font-weight="400" fill="#9FB8AC" text-anchor="middle" >MIC</text>
+<path d="M50 260.0 h8 l10 -8 v28 l-10 -8 h-8 z" fill="none" stroke="#9FB8AC" stroke-width="1.5"/>
+<text x="62" y="294.0" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10" font-weight="400" fill="#9FB8AC" text-anchor="middle" >SPK</text>
+<path d="M74 224.0 H126 M238 234.0 H300 M404 234.0 H466 M536 234.0 H588 M658 234.0 H710 M780 234.0 H826 V300 H232 V260 M126 246.0 H100 V266.0 H72" fill="none" stroke="#D6A84E" stroke-width="3" stroke-linejoin="round"/>
+<path class="pulse" d="M74 224.0 H126 M238 234.0 H710 M780 234.0 H826 V300 H232 V260 M126 246.0 H100 V266.0 H72" fill="none" stroke="#7FE3F0" stroke-width="3" stroke-linecap="round" stroke-dasharray="26 1374"/>
+<circle cx="826" cy="300" r="5" fill="#0D3A2C" stroke="#D6A84E" stroke-width="3"/>
+<circle cx="232" cy="300" r="5" fill="#0D3A2C" stroke="#D6A84E" stroke-width="3"/>
+<text x="269" y="226.0" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10" font-weight="400" fill="#9FB8AC" text-anchor="middle" >WebSocket</text>
+<text x="508" y="292" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10" font-weight="400" fill="#9FB8AC" text-anchor="middle" >audio back to the robot</text>
+<rect x="131.0" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="131.0" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="147.0" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="147.0" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="163.0" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="163.0" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="179.0" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="179.0" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="195.0" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="195.0" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="211.0" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="211.0" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="227.0" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="227.0" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="126" y="214" width="112" height="40" rx="3" fill="#15201C" stroke="#9FB8AC" stroke-width="1"/>
+<circle cx="133" cy="221" r="2" fill="#9FB8AC"/>
+<text x="182.0" y="239.0" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#EEF1EA" text-anchor="middle" >ESP32-S3</text>
+<text x="126" y="201" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10" font-weight="400" fill="#9FB8AC" text-anchor="start" >U1</text>
+<text x="182.0" y="276" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9FB8AC" text-anchor="middle" >C++ firmware</text>
+<rect x="305.7" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="305.7" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="323.0" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="323.0" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="340.3" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="340.3" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="357.7" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="357.7" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="375.0" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="375.0" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="392.3" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="392.3" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="300" y="214" width="104" height="40" rx="3" fill="#15201C" stroke="#9FB8AC" stroke-width="1"/>
+<circle cx="307" cy="221" r="2" fill="#9FB8AC"/>
+<text x="352.0" y="239.0" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#EEF1EA" text-anchor="middle" >FastAPI</text>
+<text x="300" y="201" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10" font-weight="400" fill="#9FB8AC" text-anchor="start" >U2</text>
+<text x="352.0" y="276" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9FB8AC" text-anchor="middle" >Python backend</text>
+<rect x="471.8" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="471.8" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="489.2" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="489.2" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="506.8" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="506.8" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="524.2" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="524.2" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="466" y="214" width="70" height="40" rx="3" fill="#15201C" stroke="#9FB8AC" stroke-width="1"/>
+<circle cx="473" cy="221" r="2" fill="#9FB8AC"/>
+<text x="501.0" y="239.0" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#EEF1EA" text-anchor="middle" >STT</text>
+<text x="466" y="201" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10" font-weight="400" fill="#9FB8AC" text-anchor="start" >U3</text>
+<text x="501.0" y="276" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9FB8AC" text-anchor="middle" >speech to text</text>
+<rect x="593.8" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="593.8" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="611.2" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="611.2" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="628.8" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="628.8" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="646.2" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="646.2" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="588" y="214" width="70" height="40" rx="3" fill="#15201C" stroke="#9FB8AC" stroke-width="1"/>
+<circle cx="595" cy="221" r="2" fill="#9FB8AC"/>
+<text x="623.0" y="239.0" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#EEF1EA" text-anchor="middle" >LLM</text>
+<text x="588" y="201" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10" font-weight="400" fill="#9FB8AC" text-anchor="start" >U4</text>
+<text x="623.0" y="276" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9FB8AC" text-anchor="middle" >OpenAI API</text>
+<rect x="715.8" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="715.8" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="733.2" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="733.2" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="750.8" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="750.8" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="768.2" y="208" width="6" height="6" fill="#D6A84E"/>
+<rect x="768.2" y="254" width="6" height="6" fill="#D6A84E"/>
+<rect x="710" y="214" width="70" height="40" rx="3" fill="#15201C" stroke="#9FB8AC" stroke-width="1"/>
+<circle cx="717" cy="221" r="2" fill="#9FB8AC"/>
+<text x="745.0" y="239.0" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="14" font-weight="700" fill="#EEF1EA" text-anchor="middle" >TTS</text>
+<text x="710" y="201" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10" font-weight="400" fill="#9FB8AC" text-anchor="start" >U5</text>
+<text x="745.0" y="276" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#9FB8AC" text-anchor="middle" >text to speech</text>
+<text x="828" y="322" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="10" font-weight="400" fill="#9FB8AC" text-anchor="end" >assistant-robot  ·  voice tutor pipeline</text>
+</svg>
