@@ -20,7 +20,7 @@ Sistema de vendas externas para várias lojas: app, painel web e API. O app func
 `React Native` `React` `Node.js` `PostgreSQL`<br>
 **[Telas e detalhes](https://lelojnm.github.io/projetos/grantrack/)** · Código privado
 
-<br clear="both">
+<br clear="both"><br>
 
 
 <a href="https://lelojnm.github.io/projetos/voice-tutor/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/robot-dark.png"><img src="./assets/robot-light.png" alt="Robô tutor branco com olhos de LED azul e a placa ESP32-S3 ao lado" align="left" width="400"></picture></a>
@@ -36,7 +36,7 @@ Um robô que conversa com estudantes. Fiz tudo no laboratório TRIL (UFPB): pipe
 `Python` `FastAPI` `LLMs` `C++` `ESP32-S3`<br>
 **[Vídeos e detalhes](https://lelojnm.github.io/projetos/voice-tutor/)** · **[Código](https://github.com/LeloJNM/assistant-robot)**
 
-<br clear="both">
+<br clear="both"><br>
 
 
 <a href="https://lelojnm.github.io/projetos/store-inventory-manager/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/inventory-dark.png"><img src="./assets/inventory-light.png" alt="ESP32-CAM na protoboard e o painel de estoque depois de uma leitura" align="left" width="400"></picture></a>
@@ -51,7 +51,7 @@ Controle de estoque por QR code. A ESP32-CAM fotografa o produto, a API lê o c�
 `Next.js` `FastAPI` `PostgreSQL` `C++` `ESP32-CAM`<br>
 **[Telas e detalhes](https://lelojnm.github.io/projetos/store-inventory-manager/)** · **[Código](https://github.com/LeloJNM/store-inventory-manager)**
 
-<br clear="both">
+<br clear="both"><br>
 
 
 <a href="https://lelojnm.github.io/projetos/flight-computer/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/flight-pt-dark.png"><img src="./assets/flight-pt-light.png" alt="Ilustração da curva de altitude de um minifoguete, com a ejeção da carga útil no topo" align="left" width="400"></picture></a>
@@ -66,7 +66,7 @@ Placa e firmware de altimetria que validam a ejeção da carga útil em minifogu
 `C/C++` `PCB` `Sensores`<br>
 **[Detalhes](https://lelojnm.github.io/projetos/flight-computer/)** · **[Repositório da equipe](https://github.com/ItsMeThierry/Computador-de-Bordo---Cangaco-no-Espaco)**
 
-<br clear="both">
+<br clear="both"><br>
 
 
 ## Stack
