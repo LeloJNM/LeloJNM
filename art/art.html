@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Archivo;src:url(archivo.woff2);font-weight:100 900;font-stretch:62% 125%}
+:root{--paper:#f3f5f7;--surface:#fff;--ink:#14213a;--muted:#56637a;--signal:#2d5be3;--grid:#d5dbe4}
+.dark{--paper:#111a2b;--surface:#18233a;--ink:#edf1f8;--muted:#a3b0c6;--signal:#7d9dff;--grid:#26334d}
+*{box-sizing:border-box}html,body{margin:0;background:transparent}body{font-family:Archivo;color:var(--ink)}
+section{display:none;position:relative;overflow:hidden;background:var(--paper);border:1px solid var(--grid);border-radius:10px}
+section.on{display:block}
+#hero{width:846px;height:300px}#hero svg{position:absolute;inset:0}
+#hero h1{position:absolute;left:40px;top:34px;margin:0;font-size:92px;line-height:.92;font-weight:800;font-stretch:72%;letter-spacing:-.01em}
+#hero p{position:absolute;left:42px;top:222px;margin:0;font-size:25px;line-height:1.2;font-weight:600;font-stretch:88%}
+.card{width:400px;height:300px}.card img{position:absolute;display:block}
+.shot{border:1px solid var(--grid);border-radius:6px;box-shadow:0 6px 18px #0b152933}
+#robot img{height:100%;top:0;object-fit:cover}
+#flight svg{position:absolute;inset:0}
+</style><body>
+<section id="hero"><svg width="846" height="300"><g stroke="var(--grid)" id="g"></g>
+<path transform="translate(470 40) scale(.723 .9)" d="M0 110 H40 C50 110 55 60 70 110 S85 150 90 110 100 40 110 110 120 170 130 110 140 80 150 110 H200 C210 110 220 30 230 110 S245 190 250 110 260 50 270 110 280 140 290 110 H340 C350 110 360 70 370 110 S385 150 390 110 H520" fill="none" stroke="var(--signal)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<h1>Aurélio<br>Magalhães</h1><p data-pt="Crio apps full-stack, IA aplicada e backends, até o firmware.">I build full-stack apps, applied AI and backends, down to the firmware.</p></section>
+<section id="robot" class="card"><img src="robo-frente.jpg" style="left:0;width:200px;object-position:45% 62%"><img src="robo-placa.jpg" style="left:201px;width:199px;object-position:50% 56%"></section>
+<section id="grantrack" class="card"><img class="shot" src="painel-dashboard.png" style="left:16px;top:42px;width:338px"><span style="position:absolute;right:16px;top:66px;width:104px;height:202px;overflow:hidden;border-radius:10px;border:3px solid #0b1220;box-shadow:0 6px 18px #0b152966"><img src="app-rota.png" style="width:98px;top:-10px;left:0"></span></section>
+<section id="inventory" class="card"><img src="montagem.jpeg" style="left:0;top:0;width:170px;height:300px;object-fit:cover;object-position:72% 68%"><span style="position:absolute;left:184px;top:53px;width:202px;height:194px;overflow:hidden" class="shot"><img src="scanner-retirada.png" style="width:570px;left:-126px;top:-66px"></span></section>
+<section id="flight" class="card"><svg width="400" height="300"><g stroke="var(--grid)" id="f"></g><path d="M24 250 C100 236 142 62 200 60 S310 200 376 250" fill="none" stroke="var(--signal)" stroke-width="4" stroke-linecap="round"/><circle cx="200" cy="60" r="7" fill="var(--signal)"/><g fill="var(--ink)" font-family="Archivo" font-size="16" font-weight="600"><text x="216" y="54" data-pt="Ejeção da carga útil">Payload ejection</text><text x="24" y="280" fill="var(--muted)" font-weight="500" data-pt="Altitude ao longo do tempo (ilustração)">Altitude over time (illustration)</text></g></svg></section>
+<script>const h=location.hash.slice(1).split('-'),id=h[0];if(h.includes('dark'))document.body.className='dark';if(h.includes('pt'))document.querySelectorAll('[data-pt]').forEach(e=>e.textContent=e.dataset.pt);document.getElementById(id).classList.add('on');
+const l=(e,w,h)=>{let s='';for(let x=40;x<w;x+=40)s+=`<path d="M${x} 0V${h}"/>`;for(let y=40;y<h;y+=40)s+=`<path d="M0 ${y}H${w}"/>`;document.getElementById(e).innerHTML=s};l('g',846,300);l('f',400,300)</script>
